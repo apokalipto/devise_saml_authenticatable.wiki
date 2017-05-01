@@ -4,6 +4,7 @@ Welcome to the devise_saml_authenticatable wiki!
 
 Guides for specific identity providers (IdP).
 
+- [[Okta]]
 - [[OneLogin]]
 
 ## Use cases
