@@ -5,3 +5,7 @@ Welcome to the devise_saml_authenticatable wiki!
 Guides for specific identity providers (IdP).
 
 - [[OneLogin]]
+
+## Use cases
+
+- [[Supporting multiple authentication strategies]] (including `database_authenticatable`)
