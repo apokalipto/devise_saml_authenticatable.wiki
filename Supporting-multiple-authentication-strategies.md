@@ -29,7 +29,7 @@ end
 
 Our custom `SamlSessionsController` inherits from this gem's `Devise::SamlSessionsController` and adds an `after_filter` to store the warden `winning_strategy` so we know SAML was used to log in for this user.
 
-Our logout button uses `destroy_user_session_path`, which is a custom action that uses the default `sign_out` to sign out regardless of scope; then redirects to `destroy_internal_user_sso_session_path` if the winning strategy was SAML so that the user is signed out of the IdP.
+Our logout button uses `destroy_user_session_path`, which is a custom action that uses the default `sign_out` to sign out regardless of scope; then redirects to `destroy_user_sso_session_path` if the winning strategy was SAML so that the user is signed out of the IdP.
 
 ```ruby
 class SamlSessionsController < Devise::SamlSessionsController
