@@ -1,4 +1,4 @@
-To setup multiple providers start by following the getting started guide. The following is a greatly reduced adaption of our implementation.
+To setup multiple providers start by following the getting started guide. The following is a greatly reduced adaption of our implementation. Okta and Onelogin samples are included at the end of the wiki.
 
 
   `gem 'devise_saml_authenticatable'`
