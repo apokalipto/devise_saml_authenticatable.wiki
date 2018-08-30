@@ -6,6 +6,7 @@ Guides for specific identity providers (IdP).
 
 - [[Okta]]
 - [[OneLogin]]
+- [[Google Apps]]
 
 ## Use cases
 
