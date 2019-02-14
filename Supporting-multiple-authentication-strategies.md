@@ -55,7 +55,7 @@ class AuthController
   private
 
   def authenticated_with_saml?
-    warden.session(👍 user)[:strategy] == :saml_authenticatable
+    warden.session(:user)[:strategy] == :saml_authenticatable
   rescue Warden::NotAuthenticated
     false
   end
