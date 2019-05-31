@@ -29,7 +29,7 @@
 "primary_email": "email"
 ```
 
-## devise.yml
+## devise.rb
 
 ```ruby
   # Configure with your SAML settings (see ruby-saml's README for more information: https://github.com/onelogin/ruby-saml).
