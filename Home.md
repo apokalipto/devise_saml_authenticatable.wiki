@@ -12,3 +12,7 @@ Guides for specific identity providers (IdP).
 ## Use cases
 
 - [[Supporting multiple authentication strategies]] (including `database_authenticatable`)
+
+## Troubleshooting
+
+- [[401 Unauthorized]]
