@@ -29,7 +29,7 @@ Click on the Usage section, and you can find your IDP login URL, as well as the 
     settings.authn_context                      = ''
     # NOTE: set the idp_slo_target_url if you need to support Single Logout
     settings.idp_slo_target_url                 = ''
-    settings.idp_sso_target_url                 = 'https://[your auth0 account].auth0.com/sampl/[your auth0 application client ID]'
+    settings.idp_sso_target_url                 = 'https://[your auth0 account].auth0.com/samlp/[your auth0 application client ID]'
     settings.idp_cert_fingerprint               = '[Certificate Fingerprint; see above]'
     settings.idp_cert_fingerprint_algorithm     = 'http://www.w3.org/2000/09/xmldsig#sha1'
   end
