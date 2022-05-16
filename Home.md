@@ -17,3 +17,4 @@ Guides for specific identity providers (IdP).
 
 - [[401 Unauthorized]]
 - [[Can't verify CSRF token authenticity (Rails 4 and below)]]
+- [[Redirect loop]]
