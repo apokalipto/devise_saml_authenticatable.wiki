@@ -22,7 +22,7 @@ devise_for :users
 
 ## Controller
 
-Patch this gem's `Devise::SamlSessionsController` to add an `after_filter` to store the warden `winning_strategy` so you know SAML was used to log in for this user.
+Patch this gem's `Devise::SamlSessionsController` to add an `after_action` to store the warden `winning_strategy` so you know SAML was used to log in for this user.
 
 ```ruby
 Devise::SamlSessionsController.class_eval do
