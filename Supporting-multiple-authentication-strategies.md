@@ -26,7 +26,7 @@ Patch this gem's `Devise::SamlSessionsController` to add an `after_filter` to st
 
 ```ruby
 Devise::SamlSessionsController.class_eval do
-  after_filter :store_winning_strategy, only: :create
+  after_action :store_winning_strategy, only: :create
 
   private
 
