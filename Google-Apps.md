@@ -1,10 +1,9 @@
 ## Google Apps configuration
 
-- login to admin.google.com
-- click "Apps"
-- click "SAML apps"
-- click the yellow plus button on the bottom-right of the screen
-- Step 1 of 5: click "Setup my own custom app" at the bottom of the wizard
+- login to https://admin.google.com
+- click "Apps" -> "Web and mobile apps"
+- click "Add App" -> "Add custom SAML app"
+- Step 1 of 5: enter App details
 - Step 2 of 5: copy all of the "Google IdP Information" provided and download a copy of the certificate
 - Step 3 of 5: add a custom Application Name and optional Description and custom logo
 - Step 4 of 5: fill in the following fields
