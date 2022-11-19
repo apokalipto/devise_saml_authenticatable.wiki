@@ -45,7 +45,7 @@ We are providing a few defaults (`assertion_consumer_service_binding`, `name_ide
 "firstName": "first_name"
 ```
 
-Again, you will need to document and tell your users to add `email` as an attribute or parameter depending on their setup. This is based on the `saml_default_user_key` setting in devise.rb aveo. Other attributes are optional and depend on what makes instances of User model valid. Our implementation requires first and last name validation, so we require it from our customer's provider.
+Again, you will need to document and tell your users to add `email` as an attribute or parameter depending on their setup. This is based on the `saml_default_user_key` setting in devise.rb above. Other attributes are optional and depend on what makes instances of your User model valid. Our implementation has a first name and last name validation, so we require it from our customer's provider.
 
 ## Multiple Settings
 
