@@ -76,7 +76,7 @@ For a bare bones setup, at the minimum, you must have:
 
 * `idp_sso_target_url` # where the user is redirected to for login at the IdP
 * `idp_cert_fingerprint` # for authentication - https://www.samltool.com/fingerprint.php is helpful for this
-* `idp_entity_id`  # This is used to find the idp_setup and organization when the provider sends the user back. Entity ID, or SAML Issuer ID would go here to be referenced later. This is automatically passed into the `idp_settings_adapter` from the SAML payload. One example in Okta, they call it the `SAML Issuer ID` under 'Advanced Settings' when in the `Edit SAML Integration` view.
+* `idp_entity_id`  # This is used to find the idp_setup and organization when the provider sends the user back. Entity ID, or SAML Issuer ID would go here to be referenced later. This is automatically passed into the `idp_settings_adapter` from the SAML payload OR from your overridden aions in saml_sessions_controller.rb (see below). As an example, in Okta, they call it the `SAML Issuer ID` under 'Advanced Settings' when in the `Edit SAML Integration` view.
 
 ## IdPSettingsAdapter (id_p_settings_adapter.rb)
 * Next, create a file called `id_p_settings_adapter.rb` in your `lib` directory. 
