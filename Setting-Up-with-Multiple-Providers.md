@@ -134,7 +134,7 @@ end
 ...
 ```
 
-## SamlSessionsController (saml_sessions_controller.rb)
+## SamlSessionsController [(saml_sessions_controller.rb)](https://github.com/apokalipto/devise_saml_authenticatable/blob/master/app/controllers/devise/saml_sessions_controller.rb)
 In the `saml_sessions_controller.rb` we will define the `idp_setup` that will be sent to the `idp_settings_adapter` for use in the new action. We also use the :store_winning_strategy provided in one of the issue resolutions. 
 
 In the create session, you can add attributes specific to your application if needed.
