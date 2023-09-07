@@ -8,6 +8,7 @@ Guides for specific identity providers (IdP).
 - [[OneLogin]]
 - [[Google Apps]]
 - [[Auth0]]
+- [[Azure AD]]
 
 ## Use cases
 
