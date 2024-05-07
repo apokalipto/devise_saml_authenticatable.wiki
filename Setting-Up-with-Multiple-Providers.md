@@ -66,7 +66,6 @@ We have a `IdPSetup` model with the following attributes:
 * `idp_cert_fingerprint` 
 * `organization_id` 
 * `idp_cert_fingerprint_algorithm` 
-* `idp_entity_id`
 * `created_at` 
 * `updated_at`
 
